@@ -1,0 +1,12 @@
+# Executables
+*.exe
+*.exe;
+*.dll
+*.so
+*.dylib
+govid
+
+# IDE & OS files
+.DS_Store
+.idea/
+.vscode/
